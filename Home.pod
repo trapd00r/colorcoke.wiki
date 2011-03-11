@@ -1,17 +1,38 @@
 =head1 Colorcoke
 
-=head1 EXAMPLES
+=head2 EXAMPLES
 
-The default XTerm colorset looks like this:
 
-[[colorcoke_xterm_256_defaults.png]]
+[[colorcoke_xterm_256_defaults.png|frame|alt=The default Xterm colorset]]
 
 Some of the things you can do with B<Colorcoke>:
 
-[[colorcoke_custom1]]
+[[colorcoke_custom1.png|frame|alt=colorcoke -s 0 -e 255 --random -rr 255 -rb 128 -rg 128]]
 
-[[colorcoke_custom2]]
+[[colorcoke_custom2.png|frame|alt=colorcoke -s 0 -e 255 -r 240 -g 2 -b 1]]
 
-[[colorcoke_custom3]]
+[[colorcoke_custom3.png|frame]]
 
-[[colorcoke_custom4]]
+[[colorcoke_custom4.png|frame]]
+
+=head3 ANSI Colorschemes
+
+ANSI colorschemes can be generated like so:
+
+[[colorcoke_ansi1.png|frame|alt=colorcoke -s 0 -e 15 --random -rg 0 -rb 200]]
+
+=head1 PERSISTENT COLORSCHEMES
+
+If you want to keep a generated colorscheme as your default, you can show the
+hex values for all the colors with [[https://github.com/trapd00r/rgbterm]].
+
+URxvt does not support redefining of colors above the standard ANSI set, so
+you'll need my patched version as well: [[https://github.com/trapd00r/rxvt-unicode]]
+
+After that, it's just as simple as putting the color resources in
+$HOME/.Xresources like so;
+
+    urxvt.color220: #d90e48
+    urxvt.color196: #ffff00
+
+See my examples here: [[https://github.com/trapd00r/configs/tree/master/Xresources]].
