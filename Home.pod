@@ -1,0 +1,17 @@
+=head1 Colorcoke
+
+=head1 EXAMPLES
+
+The default XTerm colorset looks like this:
+
+[[colorcoke_xterm_256_defaults.png]]
+
+Some of the things you can do with B<Colorcoke>:
+
+[[colorcoke_custom1]]
+
+[[colorcoke_custom2]]
+
+[[colorcoke_custom3]]
+
+[[colorcoke_custom4]]
